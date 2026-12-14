@@ -264,6 +264,15 @@
     const tick = t => { n++; if (t - t0 < 1000) { requestAnimationFrame(tick); return; } on = false; const fps = n * 1000 / (t - t0);
       if (APP.fx === "auto" && !LS.get("fxAutoLite", false)) { if (fps < 48) bad++; else bad = Math.max(0, bad - 1); if (bad >= 2) { LS.set("fxAutoLite", true); APP.setFx("auto"); } } };
     document.addEventListener("scroll", () => { if (on || document.hidden) return; on = true; n = 0; requestAnimationFrame(t => { t0 = t; requestAnimationFrame(tick); }); }, true); })();
+  /* Atribusi CoinGecko (wajib menurut aturan API & lomba): satu baris tertaut di bawah tiap halaman dan lembar */
+  (function () {
+    const html = '<a class="cgattr" href="https://www.coingecko.com" target="_blank" rel="noopener">Data provided by <b>CoinGecko</b></a>';
+    const put = el => { if (!el || !el.firstElementChild) return; const a = el.querySelector(":scope > .cgattr"); if (!a) el.insertAdjacentHTML("beforeend", html); else if (el.lastElementChild !== a) el.appendChild(a); };
+    const roots = () => [...document.querySelectorAll(".page"), document.getElementById("sbody")].filter(Boolean);
+    const mo = new MutationObserver(ms => ms.forEach(m => put(m.target)));
+    const init = () => roots().forEach(el => { put(el); mo.observe(el, { childList: true }); });
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  })();
   APP.start = () => { APP.applyMode(); setTimeout(() => { go("home", true); }, 30); };
   // aplikasi dibuka lagi setelah lebih dari 30 detik di belakang -> mulai dari Beranda
   let hidAt = 0; document.addEventListener("visibilitychange", () => { if (document.hidden) hidAt = Date.now(); else if (hidAt && Date.now() - hidAt > 30000) { closeSheet(); go("home", true); const p = $(".page.on"); if (p) p.scrollTop = 0; } });

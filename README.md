@@ -2,7 +2,7 @@
 
 **Long Tail Hackathon (CoinGecko API × Superteam) · Track: Consumer Apps**
 
-**Live web app:** https://pulsar-solana.pages.dev · **Android APK:** see Releases
+**Live web app:** https://pulsar-solana.pages.dev · **Android APK:** https://pulsar-solana.pages.dev/apk/Pulsar.apk
 
 Pulsar is for everyday people who hold or watch Solana tokens. It answers three questions in plain words:
 
@@ -14,7 +14,11 @@ Available in **English and Indonesian**, with a Solana theme in **Dark / Light /
 
 Pulsar is **watch-only**. It never asks for a transaction. Wallet connect only reads your address (and, on the web, asks you to sign a plain *message* to prove ownership).
 
-> Data by **CoinGecko API**.
+> Data provided by [CoinGecko](https://www.coingecko.com). Every screen and every share card carries this attribution.
+
+| Home | Token check | Radar | Pulsar Intelligence |
+|---|---|---|---|
+| ![Home](docs/home.jpg) | ![Token check](docs/token-check.jpg) | ![Radar](docs/radar.jpg) | ![AI](docs/ai.jpg) |
 
 ---
 

@@ -34,6 +34,7 @@
     g.fillStyle = "rgba(255,255,255,.6)"; g.font = F(600, 27);
     g.fillText(new Date().toLocaleString(A.lang === "en" ? "en-US" : "id-ID", { dateStyle: "medium", timeStyle: "short" }), 76, H - 64);
     const gr = g.createLinearGradient(W - 300, 0, W - 76, 0); gr.addColorStop(0, "#9945ff"); gr.addColorStop(1, "#14f195");
+    g.textAlign = "center"; g.fillStyle = "rgba(255,255,255,.42)"; g.font = F(500, 22); g.fillText("Data provided by CoinGecko", W / 2, H - 66);
     g.textAlign = "right"; g.fillStyle = gr; g.font = F(800, 30); g.fillText("Pulsar · Solana", W - 76, H - 64); g.textAlign = "left";
   }
   function pill(g, x, y, txt, col) { g.font = F(800, 34); const w = g.measureText(txt).width + 48; g.fillStyle = col + "26"; rr(g, x, y, w, 62, 31); g.fill(); g.fillStyle = col; g.fillText(txt, x + 24, y + 43); return w; }
