@@ -2,7 +2,7 @@
 
 **Long Tail Hackathon (CoinGecko API × Superteam) · Track: Consumer Apps**
 
-**Live web app:** https://pulsar-solana.pages.dev · **Android APK:** https://pulsar-solana.pages.dev/apk/Pulsar.apk
+**Live web app:** https://pulsar-solana.pages.dev · **Android APK:** https://pulsar-solana.pages.dev/apk/Pulsar.apk · **Demo video:** https://youtu.be/Vn7m6jyY_wA
 
 Pulsar is for everyday people who hold or watch Solana tokens. It answers three questions in plain words:
 
